@@ -29,7 +29,7 @@ In short,
 
 There are ways of doing much—if not all of this—from the CLI, but a hybrid—and perhaps more didactic—method combining the Github UI and the local CLI is detailed, below.
 
-1. Work on your local issue branch incrementally, testing as you go **and trying to remain focused on the issue** at hand. If you find other bugs—or think of new features as you work—make note of them so you can create new issue or feature branches to _take care of them later_.
+1. Work on your local issue branch incrementally, testing as you go **and trying to remain focused on the issue** at hand. If you find other bugs—or think of new features as you work—make note of them so you can create new issues or feature branches to _take care of them **later**_.
 2. When done, push your issue branch to the repo with `git push -u origin <branch_name>`.
 3. At Github, open a PR referencing the issue # in its comment, _and whether this PR will close the issue or not_.
 4. If the PR appears mergeable according to the Github UI, accept the PR noting in the merge comment if it closes the issue it addresses. This merges it with `master`.
